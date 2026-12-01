@@ -1,6 +1,6 @@
 {
     "latestVersion": "0.5.1",
-    "latestBuildNumber": 6,
+    "latestBuildNumber": 2,
     "changelog": "• Added background update check\n• Improved History instant sync\n• Bug fixes and stability improvements",
     "androidStoreUrl": "https://play.google.com/store/apps/details?id=com.YDTechnology.Forge",
     "iosStoreUrl": "https://apps.apple.com/app/idYOUR_IOS_APP_ID",
